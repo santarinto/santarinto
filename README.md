@@ -1,43 +1,48 @@
 <h1 align="center">Glazkov V Ilya aka Santarinto GitHub Profile README</h1>
 
 <!--START_SECTION:loc-->
-### Lines, last 7 days
+### Last 7 days
 
-| Language | Added | Deleted |
-| --- | ---: | ---: |
-| JSON | 18764 | 79 |
-| PHP | 16091 | 2934 |
-| CSS | 13854 | 10 |
-| Python | 8779 | 368 |
-| TypeScript | 5409 | 1827 |
-| Markdown | 4514 | 1237 |
-| Java | 1000 | 225 |
-| Shell | 767 | 570 |
-| SQL | 708 | 4 |
-| YAML | 551 | 138 |
-| Twig | 390 | 67 |
-| CUDA | 334 | 11 |
-| JavaScript | 146 | 85 |
-| HTML | 7 | 10 |
+72 536 lines written
 
-### Since 2026-09-01
+```
+                                 week     2026
+JSON       ████████████████████  26%      1.2%
+PHP        █████████████████     22%      1.1%
+CSS        ███████████████       19%      0.9%
+Python     █████████             12%      0.6%
+TypeScript ██████                8.0%     0.4%
+Markdown   █████                 6.3%     0.3%
+Java       ██                    2.1%     0.1%
+Shell      █                     1.1%     0.1%
+SQL        █                     1.0%     <0.1%
+YAML       █                     0.8%     <0.1%
+Twig       █                     0.5%     <0.1%
+CUDA       █                     0.5%     <0.1%
+JavaScript █                     0.2%     <0.1%
+HTML       █                     <0.1%    <0.1%
+```
 
-| Language | Added | Deleted |
-| --- | ---: | ---: |
-| PHP | 617114 | 46700 |
-| Python | 216291 | 14511 |
-| TypeScript | 201625 | 33510 |
-| Markdown | 136816 | 87079 |
-| Java | 131397 | 23192 |
-| JSON | 93157 | 9742 |
-| JavaScript | 37444 | 25204 |
-| Go | 23940 | 1956 |
-| Shell | 23880 | 9785 |
-| CSS | 20675 | 1960 |
-| YAML | 10125 | 3019 |
-| SQL | 7322 | 138 |
-| Rust | 6452 | 1026 |
-| Twig | 3969 | 5866 |
-| HTML | 807 | 261 |
-| CUDA | 334 | 11 |
+### 2026
+
+1 532 570 lines written
+
+```
+PHP        ████████████████████  40%
+Python     ███████               14%
+TypeScript ███████               13%
+Markdown   ████                  8.9%
+Java       ████                  8.6%
+JSON       ███                   6.1%
+JavaScript █                     2.4%
+Go         █                     1.6%
+Shell      █                     1.6%
+CSS        █                     1.3%
+YAML       █                     0.7%
+SQL        █                     0.5%
+Rust       █                     0.4%
+Twig       █                     0.3%
+HTML       █                     0.1%
+CUDA       █                     <0.1%
+```
 <!--END_SECTION:loc-->
