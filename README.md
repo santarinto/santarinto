@@ -3,22 +3,22 @@
 <!--START_SECTION:loc-->
 ### Last 7 days
 
-153 986 lines written
+149 309 lines written
 
 ```
                                  week     2026
-JSON       ████████████████████  63%      5.9%
-PHP        ███                   9.6%     0.9%
-Python     ██                    6.6%     0.6%
-Markdown   ██                    6.0%     0.6%
-CUDA       █                     4.3%     0.4%
-Java       █                     3.3%     0.3%
-TypeScript █                     3.2%     0.3%
-Shell      █                     1.0%     0.1%
-SQL        █                     0.6%     0.1%
-C++        █                     0.6%     0.1%
-YAML       █                     0.5%     0.1%
-JavaScript █                     0.5%     0.1%
+JSON       ████████████████████  65%      5.9%
+PHP        ███                   8.8%     0.8%
+Markdown   ██                    7.1%     0.6%
+Python     ██                    5.9%     0.5%
+CUDA       █                     4.6%     0.4%
+Java       █                     3.1%     0.3%
+TypeScript █                     1.6%     0.1%
+Shell      █                     1.2%     0.1%
+C++        █                     0.7%     0.1%
+JavaScript █                     0.6%     0.1%
+YAML       █                     0.5%     <0.1%
+SQL        █                     0.4%     <0.1%
 CSS        █                     0.2%     <0.1%
 Twig       █                     0.1%     <0.1%
 HTML       █                     <0.1%    <0.1%
@@ -26,14 +26,14 @@ HTML       █                     <0.1%    <0.1%
 
 ### 2026
 
-1 645 625 lines written
+1 648 274 lines written
 
 ```
 PHP        ████████████████████  38%
 Python     ███████               14%
 TypeScript ███████               12%
 JSON       ██████                10%
-Markdown   █████                 8.7%
+Markdown   █████                 8.8%
 Java       ████                  8.3%
 JavaScript █                     2.3%
 Shell      █                     1.5%
