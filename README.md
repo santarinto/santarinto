@@ -3,38 +3,39 @@
 <!--START_SECTION:loc-->
 ### Last 7 days
 
-25 847 lines written
+51 501 lines written
 
 ```
                                  week     2026
-Python     ████████████████████  28%      0.4%
-PHP        ██████████████████    25%      0.4%
-CUDA       ███████████████       21%      0.3%
-C++        █████████             13%      0.2%
-Java       ███                   4.1%     0.1%
-Markdown   ██                    3.2%     0.1%
-TypeScript ██                    2.8%     <0.1%
-JavaScript █                     1.4%     <0.1%
-CSS        █                     1.1%     <0.1%
-Shell      █                     0.6%     <0.1%
-JSON       █                     0.4%     <0.1%
-YAML       █                     0.1%     <0.1%
+Python     ████████████████████  46%      1.4%
+TypeScript █████                 11%      0.3%
+JavaScript ████                  10%      0.3%
+CUDA       ████                  9.7%     0.3%
+PHP        ████                  9.0%     0.3%
+C++        ███                   6.8%     0.2%
+CSS        █                     3.0%     0.1%
+Java       █                     2.1%     0.1%
+Markdown   █                     1.6%     <0.1%
+HTML       █                     0.4%     <0.1%
+Shell      █                     0.2%     <0.1%
+YAML       █                     <0.1%    <0.1%
+JSON       █                     <0.1%    <0.1%
 ```
 
 ### 2026
 
-1 646 919 lines written
+1 678 049 lines written
 
 ```
-PHP        ████████████████████  37%
-Python     ████████              14%
+PHP        ████████████████████  36%
+Python     ████████              15%
 TypeScript ███████               12%
 JSON       ██████                11%
-Java       █████                 8.3%
-Markdown   ████                  8.1%
-JavaScript █                     2.3%
+Java       █████                 8.2%
+Markdown   ████                  7.9%
+JavaScript █                     2.6%
 Shell      █                     1.5%
-Go         █                     1.5%
+Go         █                     1.4%
 CSS        █                     1.3%
 CUDA       █                     0.9%
 YAML       █                     0.6%
@@ -42,6 +43,6 @@ SQL        █                     0.5%
 Rust       █                     0.4%
 C++        █                     0.3%
 Twig       █                     0.2%
-HTML       █                     <0.1%
+HTML       █                     0.1%
 ```
 <!--END_SECTION:loc-->
