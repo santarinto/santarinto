@@ -3,21 +3,21 @@
 <!--START_SECTION:loc-->
 ### Last 7 days
 
-77 348 lines written
+75 538 lines written
 
 ```
                                  week     2026
-Python     ████████████████████  44%      2.0%
-JavaScript ████████              16%      0.7%
+Python     ████████████████████  45%      2.0%
+JavaScript ████████              17%      0.7%
 TypeScript ██████                14%      0.6%
-Java       █████                 11%      0.5%
-PHP        ███                   6.0%     0.3%
-Markdown   █                     3.2%     0.1%
-CSS        █                     2.8%     0.1%
+Java       █████                 12%      0.5%
+PHP        ██                    4.8%     0.2%
+Markdown   █                     3.3%     0.1%
+CSS        █                     2.9%     0.1%
 HTML       █                     1.1%     <0.1%
-CUDA       █                     1.0%     <0.1%
 YAML       █                     0.4%     <0.1%
 C++        █                     0.3%     <0.1%
+CUDA       █                     0.1%     <0.1%
 JSON       █                     <0.1%    <0.1%
 ```
 
